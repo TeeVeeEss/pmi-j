@@ -3,6 +3,8 @@
     "@iota/client": "^3.0.0-rc.4",
     "@iota/iota.js": "^1.8.6",
     "@iota/wallet": "^2.0.3-rc.27",
+    "@sentry/node": "^11.25.0",
+    "@sentry/profiling-node": "^11.25.0",
     "@snyk/protect": "^1.1301.0",
     "async": "^3.2.3",
     "bunyan": "^1.8.15",
@@ -20,14 +22,15 @@
     "yargs": "^17.7.1"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "assert": "^2.1.0",
     "clean-webpack-plugin": "^4.0.0",
     "colorette": "^2.0.19",
-    "crypto-browserify": "^3.12.0",
+    "crypto-browserify": "^3.3.0",
     "css-loader": "^6.7.2",
     "csv-loader": "^3.0.5",
     "dotenv-webpack": "^7.1.1",
-    "eslint-webpack-plugin": "^3.2.0",
+    "eslint-webpack-plugin": "^6.0.0",
     "file-loader": "^6.2.0",
     "html-webpack-plugin": "^5.5.3",
     "https-browserify": "^1.0.0",
@@ -50,5 +53,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "type": "module"
 }
