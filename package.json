@@ -32,7 +32,7 @@
     "dotenv-webpack": "^7.1.1",
     "eslint-webpack-plugin": "^6.0.0",
     "file-loader": "^6.2.0",
-    "html-webpack-plugin": "^5.5.3",
+    "html-webpack-plugin": "^2.5.0",
     "https-browserify": "^1.0.0",
     "node-loader": "^2.0.0",
     "os-browserify": "^0.3.0",
@@ -54,5 +54,11 @@
   "author": "",
   "license": "ISC",
   "description": "",
-  "type": "module"
+  "type": "module",
+  "allowScripts": {
+    "@iota/client@3.0.0-rc.5": true,
+    "@iota/wallet@2.0.3-rc.47": true,
+    "@sentry/node-cpu-profiler@2.4.6": true,
+    "dtrace-provider@0.8.8": true
+  }
 }
