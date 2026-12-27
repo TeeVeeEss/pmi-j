@@ -1,8 +1,5 @@
 {
   "dependencies": {
-    "@iota/client": "^3.0.0-rc.4",
-    "@iota/iota.js": "^1.8.6",
-    "@iota/wallet": "^2.0.3-rc.27",
     "@sentry/node": "^11.25.0",
     "@sentry/profiling-node": "^11.25.0",
     "@snyk/protect": "^1.1301.0",
