@@ -45,9 +45,7 @@
   "description": "",
   "type": "module",
   "allowScripts": {
-    "@iota/client@3.0.0-rc.5": true,
-    "@iota/wallet@2.0.3-rc.47": true,
-    "@sentry/node-cpu-profiler@2.4.6": true,
+    "@sentry/node-cpu-profiler@2.5.0": true,
     "dtrace-provider@0.8.8": true
   }
 }
