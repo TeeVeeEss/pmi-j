@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "@sentry/node": "^11.25.0",
-    "@sentry/profiling-node": "^11.25.0",
+    "@sentry/node": "^10.78.3",
+    "@sentry/profiling-node": "^10.78.3",
     "@snyk/protect": "^1.1301.0",
     "async": "^3.2.3",
     "bunyan": "^1.8.15",
